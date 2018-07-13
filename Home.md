@@ -4,3 +4,5 @@ This project is just for me to know about python server module.
 * Study socket module
 * Build simple chat room
 * Package the simple python program
+## Attention
+* waitting for editing
