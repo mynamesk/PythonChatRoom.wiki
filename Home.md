@@ -5,4 +5,4 @@ This project is just for me to know about python server module.
 * Build simple chat room
 * Package the simple python program
 ## Attention
-* waitting for editing
+[analyze the code](https://github.com/mynamesk/PythonChatRoom/wiki/Parse-the-source-code)
